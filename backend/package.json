@@ -1,0 +1,14 @@
+{
+  "name": "smartfarm-backend",
+  "version": "1.0.0",
+  "description": "Express + SQLite backend for the SmartFarm Crop Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}

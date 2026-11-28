@@ -1,0 +1,182 @@
+[
+  {
+    "crop_name": "Wheat",
+    "timestamp": "2026-08-02T09:00:00",
+    "soil_moisture": 40,
+    "temperature": 27,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Dry start to the week"
+  },
+  {
+    "crop_name": "Maize",
+    "timestamp": "2026-08-06T09:00:00",
+    "soil_moisture": 58,
+    "temperature": 27,
+    "rainfall": 0,
+    "sensor_status": "Faulty",
+    "notes": "Sensor requires inspection"
+  },
+  {
+    "crop_name": "Tomato",
+    "timestamp": "2026-08-03T09:00:00",
+    "soil_moisture": 51,
+    "temperature": 30,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Drying out slowly"
+  },
+  {
+    "crop_name": "Lettuce",
+    "timestamp": "2026-08-04T09:00:00",
+    "soil_moisture": 63,
+    "temperature": 24,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Stable conditions"
+  },
+  {
+    "crop_name": "Wheat",
+    "timestamp": "2026-08-06T08:00:00",
+    "soil_moisture": 63,
+    "temperature": 23,
+    "rainfall": 12,
+    "sensor_status": "Online",
+    "notes": "Heavy overnight rain"
+  },
+  {
+    "crop_name": "Tomato",
+    "timestamp": "2026-08-01T09:00:00",
+    "soil_moisture": 60,
+    "temperature": 24,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Normal morning reading"
+  },
+  {
+    "crop_name": "Maize",
+    "timestamp": "2026-08-03T09:00:00",
+    "soil_moisture": 52,
+    "temperature": 29,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Within target range"
+  },
+  {
+    "crop_name": "Lettuce",
+    "timestamp": "2026-08-01T09:00:00",
+    "soil_moisture": 72,
+    "temperature": 21,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Well watered"
+  },
+  {
+    "crop_name": "Wheat",
+    "timestamp": "2026-08-01T09:00:00",
+    "soil_moisture": 120,
+    "temperature": 25,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Intentional invalid test"
+  },
+  {
+    "crop_name": "Tomato",
+    "timestamp": "2026-08-05T09:00:00",
+    "soil_moisture": 42,
+    "temperature": 38,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Dry and hot"
+  },
+  {
+    "crop_name": "Maize",
+    "timestamp": "2026-08-05T09:00:00",
+    "soil_moisture": 57,
+    "temperature": 28,
+    "rainfall": 0,
+    "sensor_status": "Offline",
+    "notes": "Gateway lost connection"
+  },
+  {
+    "crop_name": "Lettuce",
+    "timestamp": "2026-08-05T10:00:00",
+    "soil_moisture": 68,
+    "temperature": 25,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Comfortable conditions"
+  },
+  {
+    "crop_name": "Wheat",
+    "timestamp": "2026-08-04T09:00:00",
+    "soil_moisture": 52,
+    "temperature": 24,
+    "rainfall": 3,
+    "sensor_status": "Online",
+    "notes": "Light shower overnight"
+  },
+  {
+    "crop_name": "Tomato",
+    "timestamp": "2026-08-02T09:00:00",
+    "soil_moisture": 58,
+    "temperature": 26,
+    "rainfall": 2,
+    "sensor_status": "Online",
+    "notes": "Brief drizzle"
+  },
+  {
+    "crop_name": "Maize",
+    "timestamp": "2026-08-02T09:00:00",
+    "soil_moisture": 55,
+    "temperature": 28,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Steady growth"
+  },
+  {
+    "crop_name": "Lettuce",
+    "timestamp": "2026-08-03T09:00:00",
+    "soil_moisture": 65,
+    "temperature": 23,
+    "rainfall": 0,
+    "sensor_status": "Offline",
+    "notes": "Battery replaced after this reading"
+  },
+  {
+    "crop_name": "Wheat",
+    "timestamp": "2026-08-03T09:00:00",
+    "soil_moisture": 44,
+    "temperature": 26,
+    "rainfall": 2,
+    "sensor_status": "Online",
+    "notes": "Recovering after irrigation"
+  },
+  {
+    "crop_name": "Maize",
+    "timestamp": "2026-08-04T09:00:00",
+    "soil_moisture": 49,
+    "temperature": 30,
+    "rainfall": 1,
+    "sensor_status": "Online",
+    "notes": "Just below target range"
+  },
+  {
+    "crop_name": "Lettuce",
+    "timestamp": "2026-08-02T09:00:00",
+    "soil_moisture": 69,
+    "temperature": 22,
+    "rainfall": 1,
+    "sensor_status": "Online",
+    "notes": "Light misting"
+  },
+  {
+    "crop_name": "Tomato",
+    "timestamp": "2026-08-04T09:00:00",
+    "soil_moisture": 47,
+    "temperature": 33,
+    "rainfall": 0,
+    "sensor_status": "Online",
+    "notes": "Warming up"
+  }
+]
